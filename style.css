@@ -1,0 +1,31 @@
+body {
+  width: 70%;
+  margin: auto;
+}
+
+h1,
+h2,
+h3 {
+  font-family: sans-serif;
+  margin-top: 1.5em;
+}
+
+h1 {
+  size: 32px;
+}
+
+table {
+  border-style: solid;
+  border-color: black;
+  border-width: 1px;
+}
+
+figcaption {
+  font-style: italic;
+  width: 16em;
+}
+
+figure {
+  float: right;
+  clear: right;
+}
